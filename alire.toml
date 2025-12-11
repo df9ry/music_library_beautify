@@ -1,0 +1,10 @@
+name = "music_library_beautify"
+description = "Create Directories for artist and move files into"
+version = "0.1.0-dev"
+
+authors = ["Reiner Hagn"]
+maintainers = ["Reiner Hagn <email@h256.de>"]
+maintainers-logins = ["df9ry"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
